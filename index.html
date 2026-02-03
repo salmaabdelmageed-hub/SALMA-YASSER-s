@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Vergleiche – Deutsch</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+        .question {
+            background-color: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            box-shadow: 1px 1px 5px rgba(0,0,0,0.1);
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #4CAF50;
+            color: white;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        .answers {
+            display: none;
+            background-color: #e8ffe8;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Vergleiche – Adjektive</h1>
+
+<div class="question">1. Der Berg ist (größer – kleiner) als die Burg.</div>
+<div class="question">2. Der Löwe ist (schneller – langsamer) als der Hund.</div>
+<div class="question">3. Deutschland ist (so groß – so größer) wie Ägypten.</div>
+<div class="question">4. Das Eis ist (wärmer – kälter) als der Tee.</div>
+<div class="question">5. Die Katze ist (dicker – dünner) als der Elefant.</div>
+<div class="question">6. Der Bus ist (schneller – langsamer) als das Fahrrad.</div>
+<div class="question">7. Ein Flugzeug ist (schneller – langsamer) als ein Auto.</div>
+<div class="question">8. Der Zug ist (schneller – langsamer) als der Bus.</div>
+<div class="question">9. Der Mond ist (kleiner – größer) als die Erde.</div>
+<div class="question">10. Der Apfel ist (süßer – salziger) als der Kaffee.</div>
+
+<button onclick="showAnswers()">Antworten anzeigen</button>
+
+<div class="answers" id="answers">
+    <h3>✔ Lösungen</h3>
+    <p>1. größer</p>
+    <p>2. schneller</p>
+    <p>3. so groß</p>
+    <p>4. kälter</p>
+    <p>5. dünner</p>
+    <p>6. schneller</p>
+    <p>7. schneller</p>
+    <p>8. schneller</p>
+    <p>9. kleiner</p>
+    <p>10. süßer</p>
+</div>
+
+<script>
+    function showAnswers() {
+        document.getElementById("answers").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
